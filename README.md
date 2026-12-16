@@ -10,7 +10,8 @@
   - [Segregator](https://github.com/SkorczanFFF/segregator) — receipts and warranties organizer: AI reads your documents, the app reminds you before deadlines run out; serverless on AWS with CDK · [live](https://segregator.skoftware.pl)
   - [Bolones Autodrive](https://github.com/SkorczanFFF/Bolones-Autodrive) — synthwave Three.js road trip: three minigames, car crashes on Rapier physics with crumpling bodies, a recolorable scene; plays on phones too ·
   [live](https://www.bolones-autodrive.skoftware.pl)
-  - [Yet Another Weather App](https://github.com/SkorczanFFF/YetAnotherWeatherApp) — the forecast rendered as a live 3D sky: raymarched volumetric clouds, real sun and moon, frost on the glass · [live](https://www.yet-another-weather-app.skoftware.pl)
+  - [AnotherWeather](https://github.com/SkorczanFFF/AnotherWeather) — the forecast rendered as a live 3D sky: raymarched volumetric clouds, real sun and moon, frost on the glass; as a web app and a Chrome new tab · [app](https://www.yet-another-weather-app.skoftware.pl) · [Chrome Web
+  Store](https://chromewebstore.google.com/detail/not-another-weather-tab/befmkaboakdbkgakmjlanpahconigdal)
   - [VAT-OFF](https://github.com/SkorczanFFF/VAT-OFF) — Chrome extension: hover a price, see it net of VAT, 125 countries · [Chrome Web Store](https://chromewebstore.google.com/detail/vat-off/lplomppbbkgehcldiilhckbdalnblhdl)
   - [CapCam](https://github.com/SkorczanFFF/capcam) — an Android phone as a TrackIR head tracker, over UDP to opentrack · [APK](https://github.com/SkorczanFFF/capcam/releases/latest)
   - [Pokédex](https://github.com/SkorczanFFF/pokedex) — PL/EN Pokédex with a Gen II retro mode · [live](https://www.pokedex.skoftware.pl)
@@ -26,6 +27,8 @@
   - Data — `PostgreSQL` `MySQL` `MongoDB` `Firebase`
   - Tooling — `Git` `Figma` `Claude`
 
-  **Off the clock** — WebGL experiments, game modding, small tools that scratch a real itch.
+**Off the clock** — WebGL experiments, game modding, small tools that scratch a real itch.
 
-  **Need a website or an app?** → [skoftware.pl](https://www.skoftware.pl) · [LinkedIn](https://www.linkedin.com/in/mskorus/) · skorusmaciej94@gmail.com
+**Need a website or an app?** → [skoftware.pl](https://www.skoftware.pl) · [LinkedIn](https://www.linkedin.com/in/mskorus/) · skorusmaciej94@gmail.com
+
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-support%20my%20work-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/TWOJ-NICK)
